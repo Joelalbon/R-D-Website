@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- 
+    ATRD Favicon Placeholder
+    
+    IMPORTANT: This is a PROVISIONAL favicon using a simple ATRD text mark.
+    Official favicon package is still pending in the brand asset system.
+    
+    TODO: Replace with official favicon package when available:
+    - favicon.ico (multi-resolution)
+    - favicon-16x16.png
+    - favicon-32x32.png
+    - apple-touch-icon.png
+    - android-chrome icons
+    - site.webmanifest
+    
+    See: /brand/manifests/logo-assets.json (favicon section)
+  -->
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#14b8a6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#06b6d4;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" rx="12" fill="#0f172a"/>
+  <text x="50" y="65" font-family="JetBrains Mono, monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="url(#grad)">A</text>
+</svg>

@@ -1,0 +1,104 @@
+---
+/**
+ * BrandMark Component - ATRD Logo Display
+ * 
+ * IMPORTANT: This component uses PROVISIONAL assets from /brand/assets/logo/provisional/
+ * These are raster crops from the approved brand guide image.
+ * They are NOT official master logo files.
+ * 
+ * TODO: Replace provisional assets with official SVG/PNG exports when available.
+ * Official master logo files are still pending.
+ * 
+ * Available provisional assets:
+ * - atrd-logo-primary-stacked-dev-preview.png (154x118px, ~26KB)
+ * - atrd-logo-horizontal-dev-preview.png (164x73px, ~16KB)
+ * - atrd-logo-icon-only-dev-preview.png (78x93px, ~12KB)
+ * - atrd-shortmark-dev-preview.png (105x59px, ~9KB)
+ * - Various badge variants
+ * 
+ * All provisional assets include @2x variants for retina displays.
+ * See /brand/manifests/provisional-brand-guide-crops.json for full inventory.
+ */
+
+export interface Props {
+  variant?: 'full' | 'horizontal' | 'icon' | 'shortmark' | 'text';
+  size?: 'sm' | 'md' | 'lg';
+  class?: string;
+}
+
+const { 
+  variant = 'full', 
+  size = 'md',
+  class: className = ''
+} = Astro.props;
+
+// Size mappings for different variants
+const sizeMap = {
+  sm: {
+    full: { width: 120, height: 92 },
+    horizontal: { width: 100, height: 45 },
+    icon: { width: 40, height: 48 },
+    shortmark: { width: 70, height: 39 },
+    text: { fontSize: 'text-lg' }
+  },
+  md: {
+    full: { width: 154, height: 118 },
+    horizontal: { width: 164, height: 73 },
+    icon: { width: 78, height: 93 },
+    shortmark: { width: 105, height: 59 },
+    text: { fontSize: 'text-2xl' }
+  },
+  lg: {
+    full: { width: 200, height: 153 },
+    horizontal: { width: 220, height: 98 },
+    icon: { width: 100, height: 119 },
+    shortmark: { width: 140, height: 79 },
+    text: { fontSize: 'text-4xl' }
+  }
+};
+
+// Provisional asset paths
+const provisionalAssets = {
+  full: '/brand/assets/logo/provisional/atrd-logo-primary-stacked-dev-preview.png',
+  full2x: '/brand/assets/logo/provisional/atrd-logo-primary-stacked-dev-preview@2x.png',
+  horizontal: '/brand/assets/logo/provisional/atrd-logo-horizontal-dev-preview.png',
+  horizontal2x: '/brand/assets/logo/provisional/atrd-logo-horizontal-dev-preview@2x.png',
+  icon: '/brand/assets/logo/provisional/atrd-logo-icon-only-dev-preview.png',
+  icon2x: '/brand/assets/logo/provisional/atrd-logo-icon-only-dev-preview@2x.png',
+  shortmark: '/brand/assets/logo/provisional/atrd-shortmark-dev-preview.png',
+  shortmark2x: '/brand/assets/logo/provisional/atrd-shortmark-dev-preview@2x.png'
+};
+
+const dimensions = sizeMap[size][variant];
+---
+
+{variant === 'text' ? (
+  <!-- Text fallback when no appropriate logo asset exists -->
+  <!-- This provides a clean, scalable alternative to raster assets -->
+  <span class={`font-display font-bold tracking-tight text-gradient ${dimensions.fontSize} ${className}`}>
+    ATRD
+  </span>
+) : (
+  <!-- Provisional raster asset -->
+  <!-- NOTE: These assets have dark backgrounds baked in from the brand guide -->
+  <!-- Final launch should use transparent SVG/PNG exports from official masters -->
+  <img
+    src={provisionalAssets[variant]}
+    srcset={`${provisionalAssets[variant]} 1x, ${provisionalAssets[variant + '2x']} 2x`}
+    alt="ATRD - Albon Tech R&D"
+    width={dimensions.width}
+    height={dimensions.height}
+    class={`object-contain ${className}`}
+    loading="eager"
+    decoding="async"
+  />
+)}
+
+<!-- 
+  Brand Architecture Reference:
+  - Formal company name: Albon Tech R&D
+  - Visual wordmark/logo treatment: ALBONTECH R&D
+  - Short mark: ATRD
+  - The Compound / Albon Compound: Physical deployment/test site, NOT the company
+  - Preferred phrase: "Built by Albon Tech R&D, deployed at the Albon Compound."
+-->

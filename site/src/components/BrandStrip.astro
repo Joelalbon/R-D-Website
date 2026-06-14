@@ -1,0 +1,65 @@
+---
+// Brand / Identity Strip
+// Clarifies the relationship between Albon Tech R&D and The Compound
+import BrandMark from './BrandMark.astro';
+---
+
+<section class="relative py-16 bg-gradient-to-b from-navy-900/50 to-navy-950">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <!-- Main Brand Statement -->
+    <div class="text-center">
+      <!-- Visual Separation -->
+      <div class="flex items-center justify-center space-x-4 mb-8">
+        <div class="h-px w-24 bg-gradient-to-r from-transparent to-accent-teal/30"></div>
+        <BrandMark variant="icon" size="sm" />
+        <div class="h-px w-24 bg-gradient-to-l from-transparent to-accent-teal/30"></div>
+      </div>
+
+      <!-- Primary Statement -->
+      <h2 class="text-3xl md:text-4xl font-bold text-slate-100 mb-4">
+        Built by <span class="text-gradient">Albon Tech R&D</span>,
+        <br class="hidden sm:block" />
+        deployed at <span class="text-accent-orange">the Albon Compound</span>.
+      </h2>
+
+      <!-- Clarification -->
+      <p class="max-w-2xl mx-auto text-slate-400 text-lg leading-relaxed mb-8">
+        We are a research and development company. The Compound is our physical 
+        deployment and test site—not the company itself. Systems are designed, built, 
+        and refined here, then proven in the field.
+      </p>
+
+      <!-- Brand Architecture Breakdown -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
+        <div class="glass-card p-4 text-center">
+          <p class="font-mono text-xs text-slate-500 uppercase tracking-wider mb-2">Company</p>
+          <p class="text-lg font-semibold text-slate-200">Albon Tech R&D</p>
+          <p class="text-sm text-slate-400">Formal legal name</p>
+        </div>
+
+        <div class="glass-card p-4 text-center">
+          <p class="font-mono text-xs text-slate-500 uppercase tracking-wider mb-2">Visual Identity</p>
+          <p class="text-lg font-semibold text-slate-200">ALBONTECH R&D</p>
+          <p class="text-sm text-slate-400">Logo treatment</p>
+        </div>
+
+        <div class="glass-card p-4 text-center">
+          <p class="font-mono text-xs text-slate-500 uppercase tracking-wider mb-2">Short Mark</p>
+          <p class="text-lg font-semibold text-gradient">ATRD</p>
+          <p class="text-sm text-slate-400">Shorthand / symbol</p>
+        </div>
+      </div>
+
+      <!-- Compound Note -->
+      <div class="mt-8 inline-flex items-center px-4 py-2 rounded-full bg-slate-900/50 border border-slate-800">
+        <span class="w-2 h-2 bg-accent-orange rounded-full mr-3 animate-pulse"></span>
+        <span class="text-sm text-slate-400">
+          The Albon Compound = <span class="text-accent-orange">physical property</span> and test environment
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Telemetry Line -->
+  <div class="mt-16 telemetry-line opacity-20"></div>
+</section>

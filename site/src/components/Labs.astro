@@ -1,0 +1,137 @@
+---
+// Current Labs / Workspaces Section
+const labs = [
+  {
+    id: 'signal',
+    name: 'The Signal Lab',
+    tagline: 'Electronics, IoT, Firmware',
+    description: 'Where small systems come to life. The Signal Lab focuses on electronics design, IoT device development, firmware engineering, and sensor integration. From breadboard prototypes to custom PCBs, this is where the nervous system of our projects gets built.',
+    capabilities: ['Circuit Design', 'PCB Layout', 'Firmware', 'IoT Protocols', 'Sensing'],
+    status: 'active',
+    accent: 'accent-cyan'
+  },
+  {
+    id: 'fab',
+    name: 'The Fab',
+    tagline: 'Fabrication, Prototypes, Builds',
+    description: 'The bridge between bits and atoms. The Fab houses fabrication capabilities for wood, metal, and custom fixtures. Large builds, prototypes, and physical infrastructure emerge here. When a project needs to exist in the physical world, it comes through the Fab.',
+    capabilities: ['CNC Machining', '3D Printing', 'Welding', 'Woodworking', 'Fixtures'],
+    status: 'active',
+    accent: 'accent-orange'
+  },
+  {
+    id: 'compound',
+    name: 'The Compound',
+    tagline: 'Deployment & Test Site',
+    description: 'The field laboratory. The Albon Compound is our physical deployment and test environment—not the company, but the proving ground. Real-world sensors, environmental monitoring, automation systems, and experimental deployments happen here.',
+    capabilities: ['Field Testing', 'Sensor Deployments', 'Environmental', 'Automation', 'Integration'],
+    status: 'operational',
+    accent: 'accent-teal',
+    note: 'Physical property, not the company'
+  }
+];
+---
+
+<section id="labs" class="relative py-24 bg-navy-900/30">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <!-- Section Header -->
+    <div class="text-center mb-16">
+      <p class="font-mono text-sm text-accent-orange tracking-widest uppercase mb-4">
+        Workspaces
+      </p>
+      <h2 class="text-display-3 font-bold text-slate-100 mb-6">
+        Current Labs
+      </h2>
+      <p class="max-w-2xl mx-auto text-lg text-slate-400">
+        Three interconnected spaces where research becomes reality.
+      </p>
+    </div>
+
+    <!-- Labs Grid -->
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+      {labs.map((lab) => (
+        <div class="glass-panel rounded-xl overflow-hidden group hover:border-opacity-50 transition-all duration-500">
+          <!-- Lab Header -->
+          <div class={`p-6 border-b border-slate-800 bg-gradient-to-br from-slate-900/50 to-transparent`}>
+            <div class="flex items-center justify-between mb-4">
+              <span class={`font-mono text-xs uppercase tracking-wider ${
+                lab.accent === 'accent-cyan' ? 'text-accent-cyan' : 
+                lab.accent === 'accent-orange' ? 'text-accent-orange' : 
+                'text-accent-teal'
+              }`}>
+                {lab.status}
+              </span>
+              {lab.note && (
+                <span class="text-xs text-slate-500 italic">
+                  {lab.note}
+                </span>
+              )}
+            </div>
+            
+            <h3 class="text-2xl font-bold text-slate-100 mb-1">
+              {lab.name}
+            </h3>
+            <p class={`font-mono text-sm ${
+              lab.accent === 'accent-cyan' ? 'text-accent-cyan' : 
+              lab.accent === 'accent-orange' ? 'text-accent-orange' : 
+              'text-accent-teal'
+            }`}>
+              {lab.tagline}
+            </p>
+          </div>
+
+          <!-- Lab Description -->
+          <div class="p-6">
+            <p class="text-slate-400 text-sm leading-relaxed mb-6">
+              {lab.description}
+            </p>
+
+            <!-- Capabilities -->
+            <div class="flex flex-wrap gap-2">
+              {lab.capabilities.map((cap) => (
+                <span class="px-3 py-1 text-xs font-mono rounded-full bg-slate-800 text-slate-300 border border-slate-700">
+                  {cap}
+                </span>
+              ))}
+            </div>
+          </div>
+
+          <!-- Footer -->
+          <div class="px-6 py-4 border-t border-slate-800 bg-slate-900/30">
+            <div class="flex items-center justify-between">
+              <div class="flex items-center space-x-2">
+                <span class={`w-2 h-2 rounded-full animate-pulse ${
+                  lab.accent === 'accent-cyan' ? 'bg-accent-cyan' : 
+                  lab.accent === 'accent-orange' ? 'bg-accent-orange' : 
+                  'bg-accent-teal'
+                }`}></span>
+                <span class="text-xs text-slate-500 font-mono">
+                  {lab.id.toUpperCase()}_LAB
+                </span>
+              </div>
+              <svg class="w-5 h-5 text-slate-600 group-hover:text-slate-400 transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      ))}
+    </div>
+
+    <!-- Compound Clarification -->
+    <div class="mt-12 text-center">
+      <div class="inline-flex items-center px-4 py-2 rounded-full bg-slate-900/50 border border-slate-800">
+        <svg class="w-4 h-4 text-accent-silver mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+        </svg>
+        <span class="text-sm text-slate-400">
+          The Compound is our <span class="text-accent-teal">physical deployment site</span>, not the company.
+          <span class="text-slate-500 ml-1">Built by Albon Tech R&D, deployed at the Albon Compound.</span>
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Section Divider -->
+  <div class="mt-24 telemetry-line opacity-30"></div>
+</section>

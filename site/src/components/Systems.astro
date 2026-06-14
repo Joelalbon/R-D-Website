@@ -1,0 +1,171 @@
+---
+// Featured Systems / Project Cards Section
+const projects = [
+  {
+    id: 'eli',
+    name: 'Local Eli',
+    tagline: 'On-Premises AI Agent',
+    description: 'A local AI agent system that runs entirely on-premises, respecting privacy while delivering sophisticated language model capabilities. No cloud dependency required.',
+    status: 'active',
+    tags: ['AI', 'Privacy', 'Local-First'],
+    accent: 'accent-teal'
+  },
+  {
+    id: 'mars',
+    name: 'MARS / COMET',
+    tagline: 'Documentation Systems',
+    description: 'Structured documentation workflows and knowledge management systems for complex R&D work. Capture, organize, and retrieve technical knowledge efficiently.',
+    status: 'in-dev',
+    tags: ['Docs', 'Knowledge', 'Workflow'],
+    accent: 'accent-cyan'
+  },
+  {
+    id: 'sensors',
+    name: 'Albon Compound Sensors',
+    tagline: 'Environmental Monitoring',
+    description: 'A distributed sensor network deployed across the Albon Compound for environmental monitoring, equipment tracking, and real-time data collection.',
+    status: 'deployed',
+    tags: ['IoT', 'Sensors', 'Monitoring'],
+    accent: 'accent-orange'
+  },
+  {
+    id: 'garden',
+    name: 'Garden Monitor',
+    tagline: 'Environmental Intelligence',
+    description: 'Smart environmental monitoring for the compound gardens—tracking soil moisture, temperature, light, and weather patterns to optimize growing conditions.',
+    status: 'active',
+    tags: ['AgTech', 'Sensors', 'Automation'],
+    accent: 'accent-teal'
+  },
+  {
+    id: 'propane',
+    name: 'Propane Safety System',
+    tagline: 'Gas Detection & Alerts',
+    description: 'Custom propane sensor network with intelligent alerting, designed for safety-critical monitoring in the compound\'s infrastructure systems.',
+    status: 'beta',
+    tags: ['Safety', 'Sensors', 'Alerts'],
+    accent: 'accent-yellow'
+  },
+  {
+    id: 'eli-watch',
+    name: 'ELIWATCH',
+    tagline: 'Vision & Monitoring',
+    description: 'Home Assistant and Frigate-style monitoring system combining AI vision, motion detection, and intelligent recording for comprehensive site awareness.',
+    status: 'in-dev',
+    tags: ['Vision', 'AI', 'Security'],
+    accent: 'accent-cyan'
+  }
+];
+
+const statusColors = {
+  'active': 'bg-accent-teal',
+  'in-dev': 'bg-accent-cyan',
+  'deployed': 'bg-accent-orange',
+  'beta': 'bg-accent-yellow'
+};
+
+const statusLabels = {
+  'active': 'Active',
+  'in-dev': 'In Development',
+  'deployed': 'Deployed',
+  'beta': 'Beta'
+};
+---
+
+<section id="systems" class="relative py-24">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <!-- Section Header -->
+    <div class="text-center mb-16">
+      <p class="font-mono text-sm text-accent-cyan tracking-widest uppercase mb-4">
+        Featured Systems
+      </p>
+      <h2 class="text-display-3 font-bold text-slate-100 mb-6">
+        Current Projects
+      </h2>
+      <p class="max-w-2xl mx-auto text-lg text-slate-400">
+        Experimental systems in various stages of development, from concept to deployment.
+      </p>
+    </div>
+
+    <!-- Projects Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      {projects.map((project) => (
+        <article class="glass-card group relative overflow-hidden">
+          <!-- Status Indicator -->
+          <div class="absolute top-4 right-4 flex items-center space-x-2">
+            <span class={`w-2 h-2 rounded-full ${statusColors[project.status]} animate-pulse`}></span>
+            <span class="text-xs font-mono text-slate-500">
+              {statusLabels[project.status].toUpperCase()}
+            </span>
+          </div>
+
+          <div class="p-6">
+            <!-- Project ID -->
+            <p class="font-mono text-xs text-slate-600 mb-2">
+              SYS_{project.id.toUpperCase().padStart(4, '0')}
+            </p>
+
+            <!-- Name -->
+            <h3 class="text-xl font-bold text-slate-200 mb-1 group-hover:text-white transition-colors">
+              {project.name}
+            </h3>
+
+            <!-- Tagline -->
+            <p class={`text-sm font-medium mb-3 ${
+              project.accent === 'accent-teal' ? 'text-accent-teal' :
+              project.accent === 'accent-cyan' ? 'text-accent-cyan' :
+              project.accent === 'accent-orange' ? 'text-accent-orange' :
+              'text-accent-yellow'
+            }`}>
+              {project.tagline}
+            </p>
+
+            <!-- Description -->
+            <p class="text-slate-400 text-sm leading-relaxed mb-4">
+              {project.description}
+            </p>
+
+            <!-- Tags -->
+            <div class="flex flex-wrap gap-2">
+              {project.tags.map((tag) => (
+                <span class="px-2 py-1 text-xs font-mono rounded bg-slate-800/50 text-slate-400 border border-slate-700/50">
+                  {tag}
+                </span>
+              ))}
+            </div>
+          </div>
+
+          <!-- Hover Effect -->
+          <div class={`absolute inset-0 bg-gradient-to-br ${
+            project.accent === 'accent-teal' ? 'from-accent-teal/5' :
+            project.accent === 'accent-cyan' ? 'from-accent-cyan/5' :
+            project.accent === 'accent-orange' ? 'from-accent-orange/5' :
+            'from-accent-yellow/5'
+          } to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none`}></div>
+
+          <!-- Bottom Border Glow -->
+          <div class={`absolute bottom-0 left-0 right-0 h-px ${
+            project.accent === 'accent-teal' ? 'bg-accent-teal/30' :
+            project.accent === 'accent-cyan' ? 'bg-accent-cyan/30' :
+            project.accent === 'accent-orange' ? 'bg-accent-orange/30' :
+            'bg-accent-yellow/30'
+          } opacity-0 group-hover:opacity-100 transition-opacity duration-300`}></div>
+        </article>
+      ))}
+    </div>
+
+    <!-- More Projects CTA -->
+    <div class="mt-12 text-center">
+      <p class="text-slate-500 mb-4">
+        Additional systems in various stages of research and development.
+      </p>
+      <button class="btn-secondary cursor-not-allowed opacity-50" disabled>
+        <span>View All Projects</span>
+        <span class="ml-2 text-xs">(Coming Soon)</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Section Divider -->
+  <div class="mt-24 telemetry-line opacity-30"></div>
+</section>

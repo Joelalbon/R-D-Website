@@ -1,0 +1,97 @@
+---
+// Hero Section - Main Landing Area
+import BrandMark from './BrandMark.astro';
+
+const primaryCTA = {
+  label: 'Explore Projects',
+  href: '#work'
+};
+
+const secondaryCTA = {
+  label: 'See Capabilities',
+  href: '#capabilities'
+};
+---
+
+<section class="relative min-h-screen flex items-center justify-center overflow-hidden">
+  <!-- Background Effects -->
+  <div class="absolute inset-0 bg-grid-faint opacity-50"></div>
+  <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-accent-teal/10 rounded-full blur-3xl"></div>
+  <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-accent-cyan/10 rounded-full blur-3xl"></div>
+  
+  <!-- Content -->
+  <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <!-- Brand Mark -->
+    <div class="mb-8 flex justify-center">
+      <BrandMark variant="full" size="lg" />
+    </div>
+    
+    <!-- Company Name -->
+    <p class="font-mono text-sm text-accent-silver tracking-widest uppercase mb-4">
+      Albon Tech R&D
+    </p>
+    
+    <!-- Tagline -->
+    <h1 class="text-display-1 font-bold text-gradient mb-6">
+      Built in thought.<br />
+      <span class="text-slate-200">Forged in fire.</span>
+    </h1>
+    
+    <!-- Positioning Statement -->
+    <p class="max-w-2xl mx-auto text-lg text-slate-400 mb-10 leading-relaxed">
+      An experimental research and development lab building at the intersection of 
+      AI-assisted systems, sensor networks, automation, and hardware fabrication.
+      <span class="block mt-2 text-accent-teal">
+        Built by Albon Tech R&D, deployed at the Albon Compound.
+      </span>
+    </p>
+    
+    <!-- CTAs -->
+    <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+      <a
+        href={primaryCTA.href}
+        class="btn-primary btn-glow group"
+      >
+        <span>{primaryCTA.label}</span>
+        <svg 
+          class="w-5 h-5 ml-2 transition-transform group-hover:translate-x-1" 
+          fill="none" 
+          viewBox="0 0 24 24" 
+          stroke="currentColor"
+        >
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+        </svg>
+      </a>
+      
+      <a
+        href={secondaryCTA.href}
+        class="btn-secondary group"
+      >
+        <span>{secondaryCTA.label}</span>
+        <svg 
+          class="w-5 h-5 ml-2 transition-transform group-hover:translate-x-1" 
+          fill="none" 
+          viewBox="0 0 24 24" 
+          stroke="currentColor"
+        >
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+        </svg>
+      </a>
+    </div>
+    
+    <!-- Scroll Indicator -->
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
+      <svg 
+        class="w-6 h-6 text-slate-600" 
+        fill="none" 
+        viewBox="0 0 24 24" 
+        stroke="currentColor"
+      >
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+      </svg>
+    </div>
+  </div>
+  
+  <!-- Bottom Telemetry Line -->
+  <div class="absolute bottom-0 left-0 right-0 telemetry-line"></div>
+</section>

@@ -1,0 +1,52 @@
+---
+// ATRD - Albon Tech R&D Landing Page
+// Modern, state-of-the-art 2026 R&D Lab Website
+
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Hero from '../components/Hero.astro';
+import WhatWeBuild from '../components/WhatWeBuild.astro';
+import Labs from '../components/Labs.astro';
+import Systems from '../components/Systems.astro';
+import BrandStrip from '../components/BrandStrip.astro';
+import Capabilities from '../components/Capabilities.astro';
+import Footer from '../components/Footer.astro';
+
+// Page Metadata
+const pageTitle = "Albon Tech R&D";
+const pageDescription = "AI Trajectory Research & Development. Built in thought. Forged in fire. An experimental R&D lab building at the intersection of AI-assisted systems, sensor networks, automation, and hardware fabrication.";
+---
+
+<Layout title={pageTitle} description={pageDescription}>
+  <!-- Global Styles -->
+  <style>
+    @import '../styles/global.css';
+  </style>
+
+  <!-- Header -->
+  <Header />
+
+  <!-- Main Content -->
+  <main>
+    <!-- Hero Section -->
+    <Hero />
+
+    <!-- What We Build -->
+    <WhatWeBuild />
+
+    <!-- Current Labs / Workspaces -->
+    <Labs />
+
+    <!-- Featured Systems -->
+    <Systems />
+
+    <!-- Brand Identity Strip -->
+    <BrandStrip />
+
+    <!-- Capabilities -->
+    <Capabilities />
+  </main>
+
+  <!-- Footer -->
+  <Footer />
+</Layout>

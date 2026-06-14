@@ -1,0 +1,61 @@
+---
+export interface Props {
+  title: string;
+  description?: string;
+  ogImage?: string;
+}
+
+const { 
+  title, 
+  description = "Albon Tech R&D - AI Trajectory Research & Development. Built in thought. Forged in fire.",
+  ogImage = "/images/og-image.png"
+} = Astro.props;
+
+const fullTitle = `${title} | Albon Tech R&D`;
+---
+
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description} />
+    <meta name="generator" content={Astro.generator} />
+    
+    <!-- Favicon placeholders - update when official favicons are ready -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <!-- TODO: Replace with official favicon package when available -->
+    <!-- Provisional: No official favicon assets exist yet -->
+    
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://albontechrnd.com" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={ogImage} />
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://albontechrnd.com" />
+    <meta property="twitter:title" content={fullTitle} />
+    <meta property="twitter:description" content={description} />
+    <meta property="twitter:image" content={ogImage} />
+    
+    <title>{fullTitle}</title>
+    
+    <!-- Preload Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    
+    <slot name="head" />
+  </head>
+  <body class="bg-navy-950 text-slate-50 antialiased">
+    <div class="relative min-h-screen">
+      <!-- Background Grid Pattern -->
+      <div class="fixed inset-0 bg-grid-faint pointer-events-none" aria-hidden="true"></div>
+      
+      <!-- Content -->
+      <slot />
+    </div>
+  </body>
+</html>
