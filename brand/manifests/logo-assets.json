@@ -106,8 +106,33 @@
   
   "provisional": {
     "path": "assets/logo/provisional/",
-    "description": "Development placeholders only",
-    "warning": "Not for production use"
+    "description": "Raster crops from approved brand guide image",
+    "warning": "For local/dev preview only - NOT official master logo files",
+    "officialStatus": "provisional_dev_preview_only",
+    "source": "source/atrd-brand-guide-v1.1-reference.png",
+    "files": [
+      { "name": "atrd-logo-primary-stacked-dev-preview.png", "role": "primary_stacked_logo", "size": [154, 118] },
+      { "name": "atrd-logo-primary-stacked-dev-preview@2x.png", "role": "primary_stacked_logo_2x", "size": [308, 236] },
+      { "name": "atrd-logo-horizontal-dev-preview.png", "role": "horizontal_logo", "size": [164, 73] },
+      { "name": "atrd-logo-horizontal-dev-preview@2x.png", "role": "horizontal_logo_2x", "size": [328, 146] },
+      { "name": "atrd-logo-stacked-compact-dev-preview.png", "role": "stacked_compact_logo", "size": [115, 122] },
+      { "name": "atrd-logo-stacked-compact-dev-preview@2x.png", "role": "stacked_compact_logo_2x", "size": [230, 244] },
+      { "name": "atrd-logo-icon-only-dev-preview.png", "role": "icon_only_logo", "size": [78, 93] },
+      { "name": "atrd-logo-icon-only-dev-preview@2x.png", "role": "icon_only_logo_2x", "size": [156, 186] },
+      { "name": "atrd-shortmark-dev-preview.png", "role": "atrd_shortmark", "size": [105, 59] },
+      { "name": "atrd-shortmark-dev-preview@2x.png", "role": "atrd_shortmark_2x", "size": [210, 118] },
+      { "name": "atrd-badge-full-seal-dev-preview.png", "role": "full_seal_badge", "size": [86, 76] },
+      { "name": "atrd-badge-full-seal-dev-preview@2x.png", "role": "full_seal_badge_2x", "size": [172, 152] },
+      { "name": "atrd-badge-text-ring-dev-preview.png", "role": "text_ring_badge", "size": [74, 76] },
+      { "name": "atrd-badge-text-ring-dev-preview@2x.png", "role": "text_ring_badge_2x", "size": [148, 152] },
+      { "name": "atrd-badge-patch-style-dev-preview.png", "role": "patch_style_badge", "size": [78, 76] },
+      { "name": "atrd-badge-patch-style-dev-preview@2x.png", "role": "patch_style_badge_2x", "size": [156, 152] },
+      { "name": "atrd-badge-hex-badge-dev-preview.png", "role": "hex_badge", "size": [80, 76] },
+      { "name": "atrd-badge-hex-badge-dev-preview@2x.png", "role": "hex_badge_2x", "size": [160, 152] },
+      { "name": "atrd-badge-compact-dev-preview.png", "role": "compact_badge", "size": [82, 64] },
+      { "name": "atrd-badge-compact-dev-preview@2x.png", "role": "compact_badge_2x", "size": [164, 128] }
+    ],
+    "manifest": "manifests/provisional-brand-guide-crops.json"
   },
   
   "specifications": {

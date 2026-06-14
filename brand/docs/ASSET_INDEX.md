@@ -68,16 +68,34 @@ Complete inventory of all brand assets and their locations.
 | Open Graph Image | `assets/logo/social/og-image.png` | 1200×630 | 🔴 Missing |
 | Twitter Card | `assets/logo/social/twitter-card.png` | 1200×600 | 🔴 Missing |
 
-### Provisional/Placeholder
+### Provisional Dev-Preview Assets
+
+⚠️ **For local development only - NOT for production**
+
+These are raster crops from the approved brand guide image. They are NOT official master logo files and must NOT be treated as source SVG/vector files.
 
 | Asset | Location | Purpose | Status |
 |-------|----------|---------|--------|
-| Dev Placeholder | `assets/logo/provisional/` | Development use | 🟡 Available |
+| Primary Stacked | `assets/logo/provisional/atrd-logo-primary-stacked-dev-preview.png` | Local website preview | 🟡 Provisional |
+| Horizontal | `assets/logo/provisional/atrd-logo-horizontal-dev-preview.png` | Local website preview | 🟡 Provisional |
+| Stacked Compact | `assets/logo/provisional/atrd-logo-stacked-compact-dev-preview.png` | Local website preview | 🟡 Provisional |
+| Icon Only | `assets/logo/provisional/atrd-logo-icon-only-dev-preview.png` | Local website preview | 🟡 Provisional |
+| Shortmark | `assets/logo/provisional/atrd-shortmark-dev-preview.png` | Local website preview | 🟡 Provisional |
+| Badge - Full Seal | `assets/logo/provisional/atrd-badge-full-seal-dev-preview.png` | Local website preview | 🟡 Provisional |
+| Badge - Text Ring | `assets/logo/provisional/atrd-badge-text-ring-dev-preview.png` | Local website preview | 🟡 Provisional |
+| Badge - Patch Style | `assets/logo/provisional/atrd-badge-patch-style-dev-preview.png` | Local website preview | 🟡 Provisional |
+| Badge - Hex | `assets/logo/provisional/atrd-badge-hex-badge-dev-preview.png` | Local website preview | 🟡 Provisional |
+| Badge - Compact | `assets/logo/provisional/atrd-badge-compact-dev-preview.png` | Local website preview | 🟡 Provisional |
+
+All provisional assets include `@2x` variants for retina displays.
+
+See `manifests/provisional-brand-guide-crops.json` for full inventory with source coordinates.
 
 ## Color Assets
 
 | Asset | Location | Format | Status |
 |-------|----------|--------|--------|
+| Color System Reference | `assets/colors/atrd-color-system-reference.png` | PNG | 🟡 Reference |
 | Color Swatches | `assets/colors/` | ASE, CLR | 🔴 Missing |
 | Palette Preview | `assets/colors/palette.png` | PNG | 🔴 Missing |
 
@@ -85,6 +103,7 @@ Complete inventory of all brand assets and their locations.
 
 | Asset | Location | Format | Status |
 |-------|----------|--------|--------|
+| Typography System Reference | `assets/typography/atrd-typography-system-reference.png` | PNG | 🟡 Reference |
 | Font Files | `assets/typography/` | WOFF2, TTF | 🔴 Missing |
 | Type Specimen | `assets/typography/specimen.pdf` | PDF | 🔴 Missing |
 
@@ -92,6 +111,7 @@ Complete inventory of all brand assets and their locations.
 
 | Asset | Location | Format | Status |
 |-------|----------|--------|--------|
+| Template Mockups Reference | `assets/templates/atrd-template-mockups-reference.png` | PNG | 🟡 Reference |
 | Presentation Template | `assets/templates/presentation.pptx` | PPTX | 🔴 Missing |
 | Document Template | `assets/templates/document.docx` | DOCX | 🔴 Missing |
 | Email Signature | `assets/templates/email-signature.html` | HTML | 🔴 Missing |
@@ -100,6 +120,9 @@ Complete inventory of all brand assets and their locations.
 
 | Asset | Location | Purpose | Status |
 |-------|----------|---------|--------|
+| Application Examples Reference | `assets/mockups/atrd-application-examples-reference.png` | PNG | 🟡 Reference |
+| Imagery & Graphics Style Reference | `assets/mockups/atrd-imagery-graphics-style-reference.png` | PNG | 🟡 Reference |
+| Visual Hierarchy Reference | `assets/mockups/atrd-visual-hierarchy-reference.png` | PNG | 🟡 Reference |
 | Device Mockups | `assets/mockups/devices/` | PNG, PSD | 🔴 Missing |
 | Environment Mockups | `assets/mockups/environments/` | PSD | 🔴 Missing |
 
@@ -107,7 +130,8 @@ Complete inventory of all brand assets and their locations.
 
 | Asset | Location | Format | Status | Notes |
 |-------|----------|--------|--------|-------|
-| Master Logo AI | `source/logo-master.ai` | Illustrator | 🔴 Missing | Source of truth |
+| Brand Guide Reference | `source/atrd-brand-guide-v1.1-reference.png` | PNG | 🟡 Reference | Approved brand guide image (raster) |
+| Master Logo AI | `source/logo-master.ai` | Illustrator | 🔴 Missing | Source of truth - vector master |
 | Master Logo SVG | `source/logo-master.svg` | SVG | 🔴 Missing | Clean SVG output |
 | Figma File | `source/atrd-brand.fig` | Figma | 🔴 Missing | Working design file |
 | Icon Library | `source/icons.afdesign` | Affinity | 🔴 Missing | Icon source files |
@@ -124,6 +148,7 @@ Complete inventory of all brand assets and their locations.
 | Asset | Location | Format | Status |
 |-------|----------|--------|--------|
 | Logo Assets | `manifests/logo-assets.json` | JSON | 🟡 Draft |
+| Provisional Brand Guide Crops | `manifests/provisional-brand-guide-crops.json` | JSON | 🟡 Reference |
 | Full Inventory | `manifests/asset-inventory.json` | JSON | 🔴 Missing |
 
 ## Export History
@@ -162,4 +187,4 @@ Exported assets are stored in `exports/` with date-stamped subdirectories:
 
 ---
 *Last updated: 2026-06-14*
-*Status: 🚧 Development - Master assets pending*
+*Status: 🚧 Development - Provisional raster assets imported; official master vector assets still pending*
