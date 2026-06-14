@@ -1,0 +1,128 @@
+{
+  "schema": "atrd-brand-assets-v1",
+  "generated": "2026-06-14",
+  "description": "ATRD logo asset inventory",
+  
+  "masterFiles": {
+    "illustrator": "source/logo-master.ai",
+    "svg": "source/logo-master.svg",
+    "figma": "source/atrd-brand.fig",
+    "_status": "missing",
+    "_todo": "Create master source files"
+  },
+  
+  "variants": {
+    "primary": {
+      "name": "Primary Logo",
+      "path": "assets/logo/svg/logo-primary.svg",
+      "status": "missing",
+      "usage": "Default for headers, footers, presentations",
+      "minSize": { "digital": "32px", "print": "10mm" },
+      "clearSpace": "1x"
+    },
+    "secondary": {
+      "name": "Secondary Logo",
+      "path": "assets/logo/svg/logo-secondary.svg",
+      "status": "missing",
+      "usage": "Stacked variant for square formats",
+      "minSize": { "digital": "32px", "print": "10mm" },
+      "clearSpace": "1x"
+    },
+    "icon": {
+      "name": "Icon Only",
+      "path": "assets/logo/svg/logo-icon.svg",
+      "status": "missing",
+      "usage": "Favicons, app icons, small UI",
+      "minSize": { "digital": "16px", "print": "5mm" },
+      "clearSpace": "0.5x"
+    },
+    "wordmark": {
+      "name": "Wordmark Only",
+      "path": "assets/logo/svg/logo-wordmark.svg",
+      "status": "missing",
+      "usage": "Text-only applications",
+      "minSize": { "digital": "24px", "print": "8mm" },
+      "clearSpace": "1x"
+    }
+  },
+  
+  "monochrome": {
+    "black": {
+      "full": "assets/logo/mono/logo-black.svg",
+      "icon": "assets/logo/mono/icon-black.svg",
+      "status": "missing"
+    },
+    "white": {
+      "full": "assets/logo/mono/logo-white.svg",
+      "icon": "assets/logo/mono/icon-white.svg",
+      "status": "missing"
+    }
+  },
+  
+  "pngExports": {
+    "transparent": {
+      "path": "assets/logo/png/transparent/",
+      "sizes": [64, 128, 256, 512, 1024],
+      "status": "missing"
+    },
+    "darkBg": {
+      "path": "assets/logo/png/dark-bg/",
+      "sizes": [64, 128, 256, 512, 1024],
+      "bgColor": "#171717",
+      "status": "missing"
+    },
+    "lightBg": {
+      "path": "assets/logo/png/light-bg/",
+      "sizes": [64, 128, 256, 512, 1024],
+      "bgColor": "#FFFFFF",
+      "status": "missing"
+    }
+  },
+  
+  "favicon": {
+    "package": "assets/logo/favicon/",
+    "files": [
+      { "name": "favicon.ico", "sizes": [16, 32, 48], "status": "missing" },
+      { "name": "favicon-16x16.png", "size": [16, 16], "status": "missing" },
+      { "name": "favicon-32x32.png", "size": [32, 32], "status": "missing" },
+      { "name": "apple-touch-icon.png", "size": [180, 180], "status": "missing" },
+      { "name": "android-chrome-192x192.png", "size": [192, 192], "status": "missing" },
+      { "name": "android-chrome-512x512.png", "size": [512, 512], "status": "missing" },
+      { "name": "site.webmanifest", "type": "json", "status": "missing" }
+    ]
+  },
+  
+  "social": {
+    "package": "assets/logo/social/",
+    "files": [
+      { "name": "profile-facebook.png", "size": [180, 180], "status": "missing" },
+      { "name": "profile-twitter.png", "size": [400, 400], "status": "missing" },
+      { "name": "profile-linkedin.png", "size": [300, 300], "status": "missing" },
+      { "name": "profile-github.png", "size": [500, 500], "status": "missing" },
+      { "name": "og-image.png", "size": [1200, 630], "status": "missing" },
+      { "name": "twitter-card.png", "size": [1200, 600], "status": "missing" }
+    ]
+  },
+  
+  "provisional": {
+    "path": "assets/logo/provisional/",
+    "description": "Development placeholders only",
+    "warning": "Not for production use"
+  },
+  
+  "specifications": {
+    "formats": ["svg", "png", "ico"],
+    "colorSpace": { "svg": "sRGB", "png": "sRGB", "print": "CMYK" },
+    "dpi": { "web": 72, "retina": 144, "print": 300 }
+  },
+  
+  "todo": [
+    "Create master logo in Illustrator/Figma",
+    "Export SVG variants (primary, secondary, icon, wordmark)",
+    "Generate monochrome versions",
+    "Create PNG export packages at all sizes",
+    "Build favicon multi-resolution ICO",
+    "Generate social media assets",
+    "Validate all exports against checklist"
+  ]
+}
