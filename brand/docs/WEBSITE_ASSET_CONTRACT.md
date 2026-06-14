@@ -197,12 +197,40 @@ Website must pass:
 - [ ] Typography uses brand fonts
 - [ ] No layout shifts from logo loading
 
+## Provisional Assets for Development
+
+⚠️ **These are NOT official final assets**
+
+For local development and Windsurf preview only:
+
+| Asset | Location | Usage |
+|-------|----------|-------|
+| Primary Stacked | `assets/logo/provisional/atrd-logo-primary-stacked-dev-preview.png` | Header, hero sections |
+| Horizontal | `assets/logo/provisional/atrd-logo-horizontal-dev-preview.png` | Navigation, footer |
+| Icon Only | `assets/logo/provisional/atrd-logo-icon-only-dev-preview.png` | Favicon placeholder |
+| Shortmark | `assets/logo/provisional/atrd-shortmark-dev-preview.png` | Compact spaces |
+
+**Important:**
+- These are raster crops from the brand guide image
+- They have dark backgrounds baked in
+- They are NOT transparent PNGs
+- They are NOT vector/SVG files
+- Official master logo files are still TODO
+
+### Migration Path
+
+1. **Current:** Use provisional assets for layout/dev
+2. **Next:** Import or create official vector master files
+3. **Final:** Export transparent PNGs and clean SVGs from masters
+4. **Launch:** Replace all provisional assets with official exports
+
 ## Change Log
 
 | Date | Change | Assets Affected |
 |------|--------|-----------------|
 | 2026-06-14 | Initial contract | All |
+| 2026-06-14 | Added provisional brand guide crops | Provisional assets |
 
 ---
 *Last updated: 2026-06-14*
-*Version: 1.0.0*
+*Version: 1.0.1*
